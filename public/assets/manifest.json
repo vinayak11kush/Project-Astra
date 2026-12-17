@@ -1,0 +1,50 @@
+{
+  "generator": "bake.mjs",
+  "models": [
+    {
+      "file": "astra.glb",
+      "source": "art/Astra.blend",
+      "generator": "art/astra.py",
+      "units": "meters"
+    }
+  ],
+  "size": 512,
+  "files": [
+    {
+      "file": "alloy.png",
+      "colorSpace": "sRGB"
+    },
+    {
+      "file": "rubber.png",
+      "colorSpace": "sRGB"
+    },
+    {
+      "file": "hazard.png",
+      "colorSpace": "sRGB"
+    },
+    {
+      "file": "normal.png",
+      "colorSpace": "linear"
+    },
+    {
+      "file": "ao.png",
+      "colorSpace": "linear"
+    },
+    {
+      "file": "rough.png",
+      "colorSpace": "linear"
+    },
+    {
+      "file": "emission.png",
+      "colorSpace": "linear"
+    }
+  ],
+  "runtime": [
+    "ship geometry",
+    "signs",
+    "sky",
+    "doodles",
+    "particles",
+    "WebAudio"
+  ]
+}
