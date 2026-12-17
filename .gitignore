@@ -1,0 +1,9 @@
+node_modules
+dist
+test-results
+*.log
+.env
+.env.*
+!.env.example
+Project-Astra-*.zip
+*.blend1
